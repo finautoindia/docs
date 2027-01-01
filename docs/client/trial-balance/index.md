@@ -10,6 +10,8 @@ Review and edit imported ledgers and stock items before generating financial sta
 
 - [Ledgers](ledgers.md) — chart of accounts, auto-coding, periodic balances
 - [Stock Items](stock.md) — inventory lines from import
+- [Classification review](../classification/review.md) — automatic-mode review list
+- [Classification questions](../classification/questions.md) — facts that change a line
 
 </div>
 

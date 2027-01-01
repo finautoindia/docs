@@ -33,6 +33,7 @@ View and edit ledger accounts for the selected company and financial year, run a
 
 1. If ledgers lack schedule codes, use the **Auto Code** action in the page header (when enabled in service metadata).
 2. Review mapped codes before generating reports.
+3. If the company is in automatic mode, use **Review** and **Questions** instead of editing codes. Manual coding stays available on companies that remain in manual mode.
 
 ### Step 3: Export
 
