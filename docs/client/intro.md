@@ -29,6 +29,7 @@ The top menu in FinAuto Client matches the tabs in this documentation:
 | **Fixed Assets** | Register, shifts, depreciation schedules |
 | **Share** | Authorised / issued capital, holders, transfers |
 | **Reports** | Balance sheet and custom report layouts |
+| **AIS / TDS** | Reconcile books with AIS or Form 26AS when the licence includes it |
 | **Configuration** | Service API key, Tally ODBC, coding rules, updates |
 
 ## Recommended first-day path

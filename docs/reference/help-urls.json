@@ -43,6 +43,12 @@
     {"controller": "settings", "function": "service", "docs_path": "configuration/service", "title": "Service"},
     {"controller": "settings", "function": "coding", "docs_path": "configuration/coding", "title": "Coding"},
     {"controller": "settings", "function": "cache", "docs_path": "configuration/cache", "title": "Cleanup"},
-    {"controller": "settings", "function": "tally", "docs_path": "configuration/tally", "title": "Tally"}
+    {"controller": "settings", "function": "tally", "docs_path": "configuration/tally", "title": "Tally"},
+    {"controller": "ais_tds", "function": "index", "docs_path": "client/ais-tds", "title": "AIS / TDS reconciliation"},
+    {"controller": "ais_tds", "function": "books", "docs_path": "client/ais-tds", "title": "AIS / TDS books"},
+    {"controller": "ais_tds", "function": "statements", "docs_path": "client/ais-tds", "title": "AIS / TDS statements"},
+    {"controller": "ais_tds", "function": "review", "docs_path": "client/ais-tds", "title": "AIS / TDS review"},
+    {"controller": "ais_tds", "function": "export", "docs_path": "client/ais-tds", "title": "AIS / TDS export"},
+    {"controller": "ais_tds", "function": "backup", "docs_path": "client/ais-tds", "title": "AIS / TDS backup"}
   ]
 }

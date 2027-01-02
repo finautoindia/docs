@@ -113,6 +113,8 @@ nav:
       - Overview: client/reports/index.md
       - Balance Sheet: client/reports/balance-sheet.md
       - Customize: client/reports/customize.md
+  - AIS / TDS:
+      - Reconciliation: client/ais-tds.md
   - Configuration:
       - Overview: configuration/index.md
       - Updates: configuration/updates.md
