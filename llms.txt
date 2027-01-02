@@ -6,25 +6,31 @@ FinAuto Client is a Windows desktop application for importing trial balances fro
 
 - https://finautoindia.github.io/docs/client/intro/
 - https://finautoindia.github.io/docs/client/install/
+- https://finautoindia.github.io/docs/client/company/
 - https://finautoindia.github.io/docs/client/company/index/
 - https://finautoindia.github.io/docs/client/company/branches/
 - https://finautoindia.github.io/docs/client/company/fyear/
 - https://finautoindia.github.io/docs/client/company/export/
+- https://finautoindia.github.io/docs/client/import/
 - https://finautoindia.github.io/docs/client/import/excel/
 - https://finautoindia.github.io/docs/client/import/import-data/
 - https://finautoindia.github.io/docs/client/import/other-formats/
 - https://finautoindia.github.io/docs/client/import/tally/
 - https://finautoindia.github.io/docs/client/import/resolve-conflict/
+- https://finautoindia.github.io/docs/client/trial-balance/
 - https://finautoindia.github.io/docs/client/trial-balance/ledgers/
 - https://finautoindia.github.io/docs/client/trial-balance/stock/
+- https://finautoindia.github.io/docs/client/aging/
 - https://finautoindia.github.io/docs/client/aging/vouchers/
 - https://finautoindia.github.io/docs/client/aging/payables/
 - https://finautoindia.github.io/docs/client/aging/receivables/
 - https://finautoindia.github.io/docs/client/aging/report/
+- https://finautoindia.github.io/docs/client/depreciation/
 - https://finautoindia.github.io/docs/client/depreciation/register/
 - https://finautoindia.github.io/docs/client/depreciation/asset-shifts/
 - https://finautoindia.github.io/docs/client/depreciation/chart/
 - https://finautoindia.github.io/docs/client/depreciation/by-asset/
+- https://finautoindia.github.io/docs/client/share/
 - https://finautoindia.github.io/docs/client/share/authorized/
 - https://finautoindia.github.io/docs/client/share/issued/
 - https://finautoindia.github.io/docs/client/share/buyback/
@@ -33,16 +39,20 @@ FinAuto Client is a Windows desktop application for importing trial balances fro
 - https://finautoindia.github.io/docs/client/share/payments/
 - https://finautoindia.github.io/docs/client/share/transfer-logs/
 - https://finautoindia.github.io/docs/client/share/holding-report/
+- https://finautoindia.github.io/docs/client/reports/
 - https://finautoindia.github.io/docs/client/reports/balance-sheet/
 - https://finautoindia.github.io/docs/client/reports/customize/
+- https://finautoindia.github.io/docs/client/ais-tds/
 
 ## Configuration articles
 
+- https://finautoindia.github.io/docs/configuration/
 - https://finautoindia.github.io/docs/configuration/updates/
 - https://finautoindia.github.io/docs/configuration/caprofiles/
 - https://finautoindia.github.io/docs/configuration/service/
 - https://finautoindia.github.io/docs/configuration/coding/
 - https://finautoindia.github.io/docs/configuration/cache/
+- https://finautoindia.github.io/docs/configuration/upload-diagnostics/
 - https://finautoindia.github.io/docs/configuration/tally/
 
 ## FAQ

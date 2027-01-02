@@ -407,6 +407,28 @@
     
     
       <li class="md-tabs__item">
+        <a href="../../ais-tds/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  AIS / TDS
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
         <a href="../../../configuration/" class="md-tabs__link">
           
   
@@ -853,7 +875,7 @@
   
   
   <span class="md-ellipsis">
-    Import Data
+    Excel templates
     
   </span>
   
@@ -1139,7 +1161,7 @@
   
   
   <span class="md-ellipsis">
-    Stock Items
+    StockItems
     
   </span>
   
@@ -1619,7 +1641,7 @@
   
   
   <span class="md-ellipsis">
-    Buy Back
+    Buy Back Capital
     
   </span>
   
@@ -1642,7 +1664,7 @@
   
   
   <span class="md-ellipsis">
-    Shareholders
+    Holders
     
   </span>
   
@@ -1734,7 +1756,7 @@
   
   
   <span class="md-ellipsis">
-    Holding Report
+    Report
     
   </span>
   
@@ -1877,7 +1899,86 @@
     
       
         
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
           
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    AIS / TDS
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            AIS / TDS
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ais-tds/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Reconciliation
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
         
       
         
@@ -1905,7 +2006,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -1922,14 +2023,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_10" id="__nav_10_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_11" id="__nav_11_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_10">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
             <span class="md-nav__icon md-icon"></span>
             Configuration
           </label>
@@ -2041,7 +2142,30 @@
   
   
   <span class="md-ellipsis">
-    Cache Cleanup
+    Cleanup
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../configuration/upload-diagnostics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Upload Diagnostics
     
   </span>
   
@@ -2106,10 +2230,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
         
           
-          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="0">
             
   
   
@@ -2122,8 +2246,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_11">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12">
             <span class="md-nav__icon md-icon"></span>
             FAQ
           </label>
@@ -2272,21 +2396,22 @@
 <p>Import trial balance and related data from third-party Excel layouts using the <strong>Other Formats</strong> import workflow.</p>
 <h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Company and FY selected</li>
-<li>Source file matching FinAuto-supported third-party layout (see in-app format hints)</li>
+<li>Source file matching the supported Format 1 trial balance layout</li>
+<li>Company status and income tax number for the entity in the file</li>
 </ul>
 <h2 id="steps">Steps<a class="headerlink" href="#steps" title="Permanent link">&para;</a></h2>
 <h3 id="step-1-open-other-formats-import">Step 1: Open other formats import<a class="headerlink" href="#step-1-open-other-formats-import" title="Permanent link">&para;</a></h3>
 <ol>
 <li>Go to <strong>Import → Other Formats</strong>.</li>
-<li>Read format requirements on the import page.</li>
+<li>Leave <strong>Import source</strong> on <strong>Format 1</strong> and click <strong>Download Format 1 template</strong> if you need a blank file (<code>TrialBalanceFormat1.xlsx</code>).</li>
+<li>Enter <strong>Status</strong> and <strong>Income Tax Number</strong>. Company name and FY come from the Excel file.</li>
 </ol>
 <p><img alt="Other formats import page with file upload" src="../../../assets/images/import/other-formats-01.png" /></p>
 <h3 id="step-2-upload-and-import">Step 2: Upload and import<a class="headerlink" href="#step-2-upload-and-import" title="Permanent link">&para;</a></h3>
 <ol>
-<li>Select your file.</li>
-<li>Map or confirm columns as prompted.</li>
-<li>Submit and review any validation errors.</li>
+<li>Choose the <strong>Excel Data File</strong>.</li>
+<li>Click <strong>Import</strong>.</li>
+<li>Review any validation errors. Locked financial years in the file are skipped.</li>
 </ol>
 <h2 id="related-links">Related links<a class="headerlink" href="#related-links" title="Permanent link">&para;</a></h2>
 <ul>
@@ -2306,12 +2431,12 @@
 <tr>
 <td>Unsupported layout</td>
 <td>Wrong file type</td>
-<td>Use Excel export from supported ERP template</td>
+<td>Use the Format 1 template from this page</td>
 </tr>
 <tr>
-<td>Column mismatch</td>
-<td>Extra header rows</td>
-<td>Remove title rows; keep standard header line</td>
+<td>Validation errors</td>
+<td>Extra header rows or changed columns</td>
+<td>Keep the Format 1 header row unchanged</td>
 </tr>
 </tbody>
 </table>

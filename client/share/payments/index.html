@@ -407,6 +407,28 @@
     
     
       <li class="md-tabs__item">
+        <a href="../../ais-tds/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  AIS / TDS
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
         <a href="../../../configuration/" class="md-tabs__link">
           
   
@@ -848,7 +870,7 @@
   
   
   <span class="md-ellipsis">
-    Import Data
+    Excel templates
     
   </span>
   
@@ -1032,7 +1054,7 @@
   
   
   <span class="md-ellipsis">
-    Stock Items
+    StockItems
     
   </span>
   
@@ -1517,7 +1539,7 @@
   
   
   <span class="md-ellipsis">
-    Buy Back
+    Buy Back Capital
     
   </span>
   
@@ -1540,7 +1562,7 @@
   
   
   <span class="md-ellipsis">
-    Shareholders
+    Holders
     
   </span>
   
@@ -1734,7 +1756,7 @@
   
   
   <span class="md-ellipsis">
-    Holding Report
+    Report
     
   </span>
   
@@ -1877,7 +1899,86 @@
     
       
         
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
           
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    AIS / TDS
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            AIS / TDS
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ais-tds/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Reconciliation
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
         
       
         
@@ -1905,7 +2006,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -1922,14 +2023,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_10" id="__nav_10_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_11" id="__nav_11_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_10">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
             <span class="md-nav__icon md-icon"></span>
             Configuration
           </label>
@@ -2041,7 +2142,30 @@
   
   
   <span class="md-ellipsis">
-    Cache Cleanup
+    Cleanup
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../configuration/upload-diagnostics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Upload Diagnostics
     
   </span>
   
@@ -2106,10 +2230,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
         
           
-          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="0">
             
   
   
@@ -2122,8 +2246,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_11">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12">
             <span class="md-nav__icon md-icon"></span>
             FAQ
           </label>
@@ -2269,7 +2393,7 @@
 
 
 <h1 id="share-capital-payments">Share capital payments<a class="headerlink" href="#share-capital-payments" title="Permanent link">&para;</a></h1>
-<p>Track amounts received from shareholders against subscribed capital (calls, allotments, refunds).</p>
+<p>Track amounts received against subscribed capital by share class (calls, allotments, refunds).</p>
 <h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="../subscribed/">Subscribed capital</a> entries exist</li>
@@ -2277,15 +2401,14 @@
 <h2 id="steps">Steps<a class="headerlink" href="#steps" title="Permanent link">&para;</a></h2>
 <h3 id="step-1-open-payments-grid">Step 1: Open payments grid<a class="headerlink" href="#step-1-open-payments-grid" title="Permanent link">&para;</a></h3>
 <ol>
-<li>Go to <strong>Share → Payments</strong>.</li>
-<li>Review payment dates and amounts per shareholder.</li>
+<li>Go to <strong>Share → Capital Payments</strong>.</li>
+<li>Confirm the page title is <strong>Share Payments</strong>, then review <strong>Payment Date</strong>, <strong>Amount</strong>, <strong>Share Type</strong>, <strong>Face Value</strong>, and <strong>Percentage</strong>.</li>
 </ol>
 <p><img alt="Share capital payments grid" src="../../../assets/images/share/payments-01.png" /></p>
 <h3 id="step-2-record-payments">Step 2: Record payments<a class="headerlink" href="#step-2-record-payments" title="Permanent link">&para;</a></h3>
 <ol>
-<li>Click <strong>Add</strong> and link to shareholder and share class.</li>
-<li>Enter receipt date, amount, and reference (bank/cheque).</li>
-<li>Reconcile paid-up capital in <a href="../holding-report/">Holding report</a>.</li>
+<li>Click <strong>Add</strong> and enter <strong>Ref No</strong>, <strong>Payment Date</strong>, <strong>Amount</strong>, <strong>Share Type</strong>, <strong>Face Value</strong>, and <strong>Percentage</strong>.</li>
+<li>Reconcile paid-up capital with <a href="../subscribed/">Subscribed capital</a> and <a href="../holding-report/">Holding report</a>.</li>
 </ol>
 <h2 id="related-links">Related links<a class="headerlink" href="#related-links" title="Permanent link">&para;</a></h2>
 <ul>
