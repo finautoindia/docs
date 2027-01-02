@@ -10,6 +10,7 @@ symptoms:
   - tally connection error
   - invalid api key
   - income tax number not set
+  - ais tds menu missing
 ---
 
 # Frequently asked questions
@@ -106,6 +107,20 @@ Ensure **Import Data for Aging** was selected in Tally import, or import voucher
 1. Import vouchers with **Import Data for Aging** enabled ([Tally import](../client/import/tally.md)).
 2. Run **Calculate** on [Trade receivables](../client/aging/receivables.md) and [Trade payables](../client/aging/payables.md).
 3. Open [Aging report](../client/aging/report.md) and generate again for the selected period.
+
+---
+
+## AIS / TDS menu missing
+
+**Symptom:** **AIS / TDS** is not in the client menu, or a reconciliation page says **This feature is not enabled.**
+
+**Cause:** The licence does not include AIS / TDS reconciliation, or the client has not synced features after a grant.
+
+**Resolution:**
+
+1. Ask an admin to grant **AIS / TDS reconciliation** on the subscription. Balance Sheet does not enable this feature.
+2. Open **Configuration → Service** and click **Update**.
+3. Confirm the company and financial year, then open **AIS / TDS → Confirm**. See [AIS / TDS reconciliation](../client/ais-tds.md).
 
 ---
 

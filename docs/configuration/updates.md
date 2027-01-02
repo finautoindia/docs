@@ -14,7 +14,7 @@ symptoms:
 
 # Software updates
 
-Download and install the latest FinAuto Client when a new version is available.
+Download and install the latest FinAuto Client when a new version is available. AIS / TDS reconciliation, when licensed, is updated with the same client installer.
 
 ## Prerequisites
 

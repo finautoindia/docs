@@ -29,6 +29,7 @@ The top menu in FinAuto Client matches the tabs in this documentation:
 | **Fixed Assets** | Register, shifts, depreciation schedules |
 | **Share** | Authorised / issued capital, holders, transfers |
 | **Reports** | Customize accounting policies |
+| **AIS / TDS** | When licensed: confirm PAN and period, import books, load AIS or Form 26AS, review, export |
 | **Configuration** | Service API key, Tally ODBC, coding rules, cleanup, diagnostics, updates |
 
 Balance sheet generation is opened from the company grid.

@@ -42,6 +42,7 @@ FinAuto Client is a Windows desktop application for importing trial balances fro
 - https://finautoindia.github.io/docs/client/reports/
 - https://finautoindia.github.io/docs/client/reports/balance-sheet/
 - https://finautoindia.github.io/docs/client/reports/customize/
+- https://finautoindia.github.io/docs/client/ais-tds/
 
 ## Configuration articles
 

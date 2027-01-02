@@ -53,6 +53,12 @@ IN_SCOPE_ACTIONS = {
     ("settings", "cache"),
     ("settings", "upload_diagnostics"),
     ("settings", "tally"),
+    ("ais_tds", "index"),
+    ("ais_tds", "books"),
+    ("ais_tds", "statements"),
+    ("ais_tds", "review"),
+    ("ais_tds", "export"),
+    ("ais_tds", "backup"),
 }
 
 

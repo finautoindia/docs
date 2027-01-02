@@ -63,6 +63,12 @@ Step-by-step guides for every screen in FinAuto Client. Open <strong>Help</stron
 <span>Balance sheet, customize</span>
 </a>
 
+<a class="fa-docs-menu-tile" href="client/ais-tds/">
+<span class="fa-docs-menu-tile__icon"><img src="assets/icons/reports.svg" alt="" width="40" height="40"></span>
+<strong>AIS / TDS</strong>
+<span>Reconcile AIS and Form 26AS</span>
+</a>
+
 <a class="fa-docs-menu-tile" href="configuration/">
 <span class="fa-docs-menu-tile__icon"><img src="assets/icons/configuration.svg" alt="" width="40" height="40"></span>
 <strong>Configuration</strong>
