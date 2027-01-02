@@ -23,15 +23,15 @@ Record shares issued to shareholders up to authorized limits.
 
 ### Step 1: Open issued capital
 
-1. Go to **Share → Issued**.
-2. Review issued classes and counts.
+1. Go to **Share → Issued Capital**.
+2. Confirm the page title is **Share Capital Issued**, then review issued classes. **No Shares** is calculated from capital and face value.
 
 ![Issued capital grid](../../assets/images/share/issued-01.png)
 
 ### Step 2: Add issuance
 
-1. Click **Add** and link to authorized class.
-2. Enter issue date, number of shares, and consideration details.
+1. Click **Add** and enter **Ref No**, **Issued Capital**, **Issue Date**, **Share Type**, **Percentage**, and **Face Value**.
+2. Confirm **No Shares** after save.
 3. Update [Subscribed capital](subscribed.md) and [Payments](payments.md) as needed.
 
 ## Related links

@@ -13,7 +13,7 @@ symptoms:
 
 # Share capital payments
 
-Track amounts received from shareholders against subscribed capital (calls, allotments, refunds).
+Track amounts received against subscribed capital by share class (calls, allotments, refunds).
 
 ## Prerequisites
 
@@ -23,16 +23,15 @@ Track amounts received from shareholders against subscribed capital (calls, allo
 
 ### Step 1: Open payments grid
 
-1. Go to **Share → Payments**.
-2. Review payment dates and amounts per shareholder.
+1. Go to **Share → Capital Payments**.
+2. Confirm the page title is **Share Payments**, then review **Payment Date**, **Amount**, **Share Type**, **Face Value**, and **Percentage**.
 
 ![Share capital payments grid](../../assets/images/share/payments-01.png)
 
 ### Step 2: Record payments
 
-1. Click **Add** and link to shareholder and share class.
-2. Enter receipt date, amount, and reference (bank/cheque).
-3. Reconcile paid-up capital in [Holding report](holding-report.md).
+1. Click **Add** and enter **Ref No**, **Payment Date**, **Amount**, **Share Type**, **Face Value**, and **Percentage**.
+2. Reconcile paid-up capital with [Subscribed capital](subscribed.md) and [Holding report](holding-report.md).
 
 ## Related links
 

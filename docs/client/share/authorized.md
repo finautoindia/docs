@@ -13,7 +13,7 @@ symptoms:
 
 # Authorized capital
 
-Maintain authorized share capital classes (type, face value, number of shares) for the company.
+Maintain authorised share capital classes (authorization capital, share type, face value) for the company.
 
 ## Prerequisites
 
@@ -24,21 +24,21 @@ Maintain authorized share capital classes (type, face value, number of shares) f
 
 ### Step 1: Open authorized capital grid
 
-1. Go to **Share → Authorized**.
-2. Review existing authorized classes.
+1. Go to **Share → Authorised Capital**.
+2. Confirm the page title is **Share Capital Authorized**, then review existing classes.
 
 ![Authorized capital grid with share classes](../../assets/images/share/authorized-01.png)
 
 ### Step 2: Add or edit classes
 
-1. Click **Add** to create a share class with face value and authorized count.
-2. Edit rows to correct face value or authorized shares before subscribed/issued entries.
+1. Click **Add** and enter **Ref No**, **Authorization Date**, **Authorization Capital**, **Share Type**, **Percentage**, and **Face Value**.
+2. Edit rows to correct those values before subscribed/issued entries.
 
 ## Related links
 
 - [Issued capital](issued.md)
 - [Subscribed capital](subscribed.md)
-- [Shareholders](holders.md)
+- [Holders](holders.md)
 - [Holding report](holding-report.md)
 
 ## Troubleshooting

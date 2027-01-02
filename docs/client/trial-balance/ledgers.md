@@ -31,14 +31,15 @@ View and edit ledger accounts for the selected company and financial year, run a
 
 ### Step 2: Auto-code (optional)
 
-1. If ledgers lack schedule codes, use the **Auto Code** action in the page header (when enabled in service metadata).
-2. Review mapped codes before generating reports.
-3. If the company is in automatic mode, use **Review** and **Questions** instead of editing codes. Manual coding stays available on companies that remain in manual mode.
+1. If ledgers lack schedule codes, use **Auto Code** in the page header when that action is enabled.
+2. Use **Carry Codes** to copy codes from another year when ledger names match.
+3. Tick **Override** only when you want existing codes replaced.
+4. Review mapped codes before generating reports. Locked financial years hide these coding actions.
 
 ### Step 3: Export
 
-1. Use grid export actions to download ledger data for review or Excel round-trips.
-2. Re-import changes via [Import Excel](../import/excel.md) when applicable.
+1. Use the grid **Excel** export to download ledger data for review or round-trips.
+2. Re-import changes on **Import → From Excel** using the **Ledgers** card.
 
 ![Ledgers grid with page header, company bar, and trial balance columns](../../assets/images/trial-balance/ledgers-index-01.png)
 
@@ -57,7 +58,7 @@ View and edit ledger accounts for the selected company and financial year, run a
 |---------|--------------|------------|
 | Unclassified ledger on balance sheet | Missing code | Run auto-code or assign codes manually / in Tally |
 | Empty grid | Wrong FY or no import | Confirm FY; re-import trial balance |
-| Auto-code disabled | Metadata not refreshed | **Configuration → Service → Update** |
+| Auto-code disabled | Feature off or metadata not refreshed | Enable **Enable Auto Code Feature** on **Configuration → Service**, then click **Update** |
 
 See also [Common issues](../../faq/common-issues.md).
 

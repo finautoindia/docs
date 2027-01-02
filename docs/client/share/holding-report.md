@@ -6,7 +6,6 @@ function: share_holding_view
 keywords:
   - shareholding
   - cumulative holding
-  - holder fy
   - excel export
 symptoms:
   - holding report empty
@@ -15,7 +14,7 @@ symptoms:
 
 # Share holding report
 
-View cumulative shareholding by shareholder as of the selected financial year end and export to Excel.
+View cumulative shareholding by shareholder as of the selected financial year end on **Share Holding View**, then export to Excel.
 
 ## Prerequisites
 
@@ -26,8 +25,8 @@ View cumulative shareholding by shareholder as of the selected financial year en
 
 ### Step 1: Open holding view
 
-1. Go to **Share → Holding Report** (Share Holding View).
-2. Review shareholder, share type, face value, percentage, capital, and share count columns.
+1. Go to **Share → Report**.
+2. Confirm the page title is **Share Holding View**, then review **Share Holder Id**, **Name**, **Holder Type**, **Share Type**, **Face Value**, **Percentage**, **Capital**, **No of Shares**, and **Last Updated**.
 
 ![Share holding report grid with cumulative percentages](../../assets/images/share/holding-report-01.png)
 
@@ -36,7 +35,6 @@ The grid shows cumulative holdings with **Last Updated** action date per holder.
 ### Step 2: Export
 
 1. Use the grid **Excel** export for audit working papers or MCA schedules.
-2. For holder-wise FY drill-down, use the **Holder FY** view from the Share menu (same documentation applies).
 
 ### Step 3: Reconcile
 
@@ -45,13 +43,9 @@ The grid shows cumulative holdings with **Last Updated** action date per holder.
 
 ## Related links
 
-- [Shareholders](holders.md)
+- [Holders](holders.md)
 - [Transfer logs](transfer-logs.md)
 - [Balance sheet](../reports/balance-sheet.md)
-
-## Related controller
-
-The **Holder FY** screen (`share` / `holder_fy`) shows year-specific holder movements; maintain data using the same share menus above.
 
 ## Troubleshooting
 

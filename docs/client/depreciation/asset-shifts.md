@@ -5,35 +5,35 @@ controller: depreciation
 function: asset_shifts
 keywords:
   - asset shift
-  - transfer
-  - location change
+  - double shift
+  - triple shift
 symptoms:
   - shift not reflected
 ---
 
 # Asset shifts
 
-Record transfers of fixed assets between locations or categories within the same company.
+Record double-shift and triple-shift working days for fixed assets in the selected financial year.
 
 ## Prerequisites
 
 - Assets exist in [Fixed asset register](register.md)
-- Financial year unlocked if edits are required ([Financial years](../company/fyear.md))
+- Company and financial year selected in the top bar
 
 ## Steps
 
 ### Step 1: Open asset shifts
 
 1. Go to **Fixed Assets → Asset Shifts**.
-2. Review existing shift entries.
+2. Review existing shift entries for the selected FY.
 
 ![Asset shifts grid with company bar](../../assets/images/depreciation/asset-shifts-01.png)
 
-### Step 2: Add a shift
+### Step 2: Add shift days
 
 1. Click **Add** and select the asset.
-2. Enter shift date, from/to location or category, and supporting voucher reference.
-3. Save and verify the register reflects the change.
+2. Enter **Double Shift Days** and **Triple Shift Days** for the selected FY.
+3. Save. Each asset can have only one shift row per financial year.
 
 ## Related links
 
@@ -45,7 +45,7 @@ Record transfers of fixed assets between locations or categories within the same
 | Symptom | Likely cause | Resolution |
 |---------|--------------|------------|
 | Asset not in list | Not in register | Import asset in Register first |
-| Cannot save | FY locked | Unlock FY on company FY screen |
+| Already added for this asset | Shift row exists for the FY | Edit the existing row instead of adding another |
 
 See also [Common issues](../../faq/common-issues.md).
 

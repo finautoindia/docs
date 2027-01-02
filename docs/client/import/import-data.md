@@ -1,8 +1,8 @@
 ---
-title: Import Data Templates
+title: Excel Templates
 client_version: "9.0"
 controller: excel
-function: import_data
+function: import_excel
 keywords:
   - excel templates
   - ledgers export
@@ -12,45 +12,56 @@ symptoms:
   - template columns invalid
 ---
 
-# Import data templates
+# Excel templates
 
-Export module-specific Excel templates from their screens, edit offline, and re-import through **Import → Import Data**.
+Download blank templates from **Import → From Excel**, or export current rows from a module grid, edit the file, and re-import on the matching card.
+
+`excel/import_data` redirects to this Excel hub. There is no separate **Import Data** menu item.
 
 ## Prerequisites
 
-- Source data already in the client for the module you are exporting
 - Company and FY selected
+- For fixed assets: depreciation method set on the company
+
+## Templates on From Excel
+
+| Card | Download | Notes |
+|------|----------|-------|
+| Ledgers | `LedgersTemplate.xlsx` | Mandatory: Name, Primary Group, Opening Balance, Total Debits, Total Credits, Closing Balance, External Id |
+| Stock items | `StockItemsTemplate.xlsx` | Sheet `StockItems`, or the first sheet on a dedicated stock upload |
+| Company package | `CompanyTemplate.zip` | Zip of company, FY, ledger, stock, fixed-asset, and share files |
+| Aging vouchers | `AgingVouchersTemplate.xlsx` | Sheet must be named `Aging Vouchers` |
+| Fixed assets | `FixedAssetsTemplate.xlsx` | Sheet must be named `FixedAssets` |
+| Share capital | subscribed-only or full workbook | Subscribed-only: `Shares Subscribed`. Full: `Share Capital Authorized`, `Share Capital Issued`, `Share Capital BuyBack`, `Share Holders`, `Shares Subscribed`, `Share Payments`, `Share Transfer Logs`. Keep headers unchanged. |
+
+Alternatively, open the module grid (for example **Trial Balance → Ledgers** or **Fixed Assets → Register**) and use **Excel** export of current rows, then re-import on **Import → From Excel**.
 
 ## Steps
 
-### Step 1: Export from module
+1. Go to **Import → From Excel**.
+2. Download the template for the card you need, or start from a grid Excel export.
+3. Fill the rows. Keep sheet names and header labels unchanged.
+4. Upload the file on the matching card and click **Import**.
 
-1. Open the target module (for example **Trial Balance → Ledgers**).
-2. Use the grid **Export** action to download the template workbook.
-
-![Import Data screen with module template upload](../../assets/images/import/import-data-01.png)
-
-### Step 2: Import revised file
-
-1. Go to **Import → Import Data** (or the **Import Data** entry under Import).
-2. Select the module type matching your file.
-3. Upload the updated workbook and submit.
-
-!!! warning "Data overwrite"
-    Import replaces existing module data for the scope defined in the template. Back up exports before bulk changes.
+!!! warning "Ledger and stock updates"
+    Ledger and stock import updates matching rows and inserts new rows for the selected company and FY. Back up a grid Excel export before bulk changes.
 
 ## Related links
 
 - [Import from Excel](excel.md)
 - [Ledgers](../trial-balance/ledgers.md)
 - [Stock items](../trial-balance/stock.md)
+- [Fixed asset register](../depreciation/register.md)
+- [Aging vouchers](../aging/vouchers.md)
+- [Subscribed capital](../share/subscribed.md)
 
 ## Troubleshooting
 
 | Symptom | Likely cause | Resolution |
 |---------|--------------|------------|
-| Column errors | Edited headers removed | Do not change header row names |
-| Partial import | Wrong module selected | Match template type to import form |
+| Column errors / mandatory headers missing | Edited headers or old template | Re-download from **Import → From Excel**; keep `External Id` for ledgers and stock |
+| Sheet not found | Wrong sheet name | Use the sheet name listed above |
+| Partial import | Wrong card used | Match the file to the upload card |
 
 See also [Common issues](../../faq/common-issues.md).
 

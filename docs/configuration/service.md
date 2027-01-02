@@ -33,8 +33,13 @@ Connect the FinAuto Client to your cloud account and refresh server metadata use
 
 ### Step 2: Enter domain and API key
 
-1. Enter your **domain** (as provided by FinAuto support or your account setup).
-2. Paste the **API key** from your cloud dashboard.
+1. Enter **Domain** (as provided by FinAuto support or your account setup).
+2. Paste the **API Key** from your cloud dashboard.
+3. Set the options that apply to your account:
+   - **Enable Quarterly or Half Yearly Balance Sheets**
+   - **Generate Reports in Cloud**
+   - **Enable Auto Code Feature**
+   - **Send data to cloud for troubleshooting & support**
 
 !!! warning "Protect your API key"
     Do not share API keys in email, chat, or screenshots. Regenerate the key from the cloud portal if it is exposed.
@@ -44,6 +49,7 @@ Connect the FinAuto Client to your cloud account and refresh server metadata use
 1. Click **Update**.
 2. Wait for the client to refresh code maps, feature flags, and sync rules from the server.
 3. Confirm the success message **Service Configurations Updated**.
+4. Some of the checkboxes above may stay read-only until the server enables them for your account.
 
 ![Service Configuration form showing Domain, API Key fields and Update button](../assets/images/configuration/service-settings-01.png)
 

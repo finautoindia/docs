@@ -33,21 +33,23 @@ Import and maintain the Property, Plant & Equipment (PPE) register used for depr
 
 ### Step 2: Import register (first time)
 
-1. Scroll to the bottom and download the Excel template.
-2. Enter asset-wise data including **opening WDV** per audited accounts.
-3. Upload via **Import from Excel**.
+1. Go to **Import → From Excel** and download **FixedAssetsTemplate.xlsx** from the **Fixed assets** card, or use the grid **Excel** export from this Register page.
+2. Enter asset-wise data including **opening WDV** per audited accounts. Keep the sheet name **FixedAssets**.
+3. Upload the file on the **Fixed assets** card and click **Import**. A company-package import can also include a `FixedAssets` sheet.
 
 ![Opening WDV column in Excel template import for fixed assets](../../assets/images/depreciation/register-wdv-01.png)
 
 !!! warning "Opening WDV"
     On first import, enter the last written down value (WDV) for each asset exactly as per audited financials. Incorrect opening WDV affects all future depreciation.
 
+The From Excel card describes this import for private limited companies. Fixed-asset import is company-level and stays available when the FY is locked.
+
 ### Step 3: Year-on-year additions
 
-- **Tally users:** Import yearly additions via [Import from Tally](../import/tally.md).
+- **Tally users:** Import yearly additions via [Import from Tally](../import/tally.md) with **Import Fixed Asset Additions** enabled.
 - **Excel users:** Add new rows in the same template and re-import.
 
-The register plots automatically in generated financial statements (PPE notes with opening, additions, depreciation, closing WDV).
+The register is used in generated financial statements (PPE notes with opening, additions, depreciation, closing WDV).
 
 ![PPE register plotted in financial statement notes](../../assets/images/depreciation/register-notes-01.png)
 
@@ -57,12 +59,14 @@ The register plots automatically in generated financial statements (PPE notes wi
 - [Depreciation by asset](by-asset.md)
 - [Asset shifts](asset-shifts.md)
 - [Manage company](../company/index.md)
+- [Import from Excel](../import/excel.md)
+- [Excel templates](../import/import-data.md)
 
 ## Troubleshooting
 
 | Symptom | Likely cause | Resolution |
 |---------|--------------|------------|
-| Import validation errors | Template columns missing | Re-download template from Register page |
+| Import validation errors | Template columns missing or sheet not named `FixedAssets` | Re-download `FixedAssetsTemplate.xlsx` from **Import → From Excel** |
 | Depreciation method change warning | Existing assets in register | Allow time for recalculation (shown when editing company) |
 | PPE notes blank in BS | No register imported | Complete Step 2 import |
 

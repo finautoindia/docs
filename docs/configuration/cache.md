@@ -1,5 +1,5 @@
 ---
-title: Cache Cleanup
+title: Cleanup
 client_version: "9.0"
 controller: settings
 function: cache
@@ -23,8 +23,8 @@ Clear local cache and temporary balance sheet files to resolve stale report outp
 
 ### Step 1: Open cleanup
 
-1. Go to **Configuration → Cleanup** (cache).
-2. Click **CleanUp**.
+1. Go to **Configuration → Cleanup**.
+2. Confirm the page title is **Cache Configuration**, then click **CleanUp**.
 
 ![Cache cleanup screen with CleanUp button](../assets/images/configuration/cache-01.png)
 

@@ -28,16 +28,18 @@ Create and manage Chartered Accountant profiles printed on balance sheet salutat
 
 ![CA profiles grid with add action](../assets/images/configuration/caprofiles-01.png)
 
-   - CA name
-   - Firm name
-   - Membership number
-   - Address (optional)
+   - **CA Name**
+   - **CA Designation**
+   - **CA Membership No**
+   - **CA Firm Name**
+   - **CA FRN No**
+   - **CA Email**
 3. Save.
 
 ### Step 2: Assign to company
 
 1. Open [Manage company](../client/company/index.md).
-2. Edit the company and select the **CA profile** from the dropdown.
+2. Edit the company and select the profile in **CA**.
 3. Save.
 
 ## Related links

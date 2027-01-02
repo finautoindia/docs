@@ -91,7 +91,7 @@ After Excel export, open **MASTER SHEET** → cell **Convert To** (F1/F2) to sca
 
 ## Aging vouchers missing
 
-Ensure **Import data for aging** was selected in Tally import or import vouchers via Excel templates.
+Ensure **Import Data for Aging** was selected in Tally import, or import vouchers from **Import → From Excel** using `AgingVouchersTemplate.xlsx`.
 
 ---
 
@@ -103,7 +103,7 @@ Ensure **Import data for aging** was selected in Tally import or import vouchers
 
 **Resolution:**
 
-1. Import vouchers with **Import data for aging** enabled ([Tally import](../client/import/tally.md)).
+1. Import vouchers with **Import Data for Aging** enabled ([Tally import](../client/import/tally.md)).
 2. Run **Calculate** on [Trade receivables](../client/aging/receivables.md) and [Trade payables](../client/aging/payables.md).
 3. Open [Aging report](../client/aging/report.md) and generate again for the selected period.
 

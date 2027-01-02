@@ -79,14 +79,14 @@ nav:
   - Import:
       - Overview: client/import/index.md
       - From Excel: client/import/excel.md
-      - Import Data: client/import/import-data.md
+      - Excel templates: client/import/import-data.md
       - Other Formats: client/import/other-formats.md
       - From Tally: client/import/tally.md
       - Resolve Conflicts: client/import/resolve-conflict.md
   - Trial Balance:
       - Overview: client/trial-balance/index.md
       - Ledgers: client/trial-balance/ledgers.md
-      - Stock Items: client/trial-balance/stock.md
+      - StockItems: client/trial-balance/stock.md
   - Aging:
       - Overview: client/aging/index.md
       - Vouchers: client/aging/vouchers.md
@@ -103,25 +103,24 @@ nav:
       - Overview: client/share/index.md
       - Authorised Capital: client/share/authorized.md
       - Issued Capital: client/share/issued.md
-      - Buy Back: client/share/buyback.md
-      - Shareholders: client/share/holders.md
+      - Buy Back Capital: client/share/buyback.md
+      - Holders: client/share/holders.md
       - Subscribed Capital: client/share/subscribed.md
       - Capital Payments: client/share/payments.md
       - Transfer Logs: client/share/transfer-logs.md
-      - Holding Report: client/share/holding-report.md
+      - Report: client/share/holding-report.md
   - Reports:
       - Overview: client/reports/index.md
       - Balance Sheet: client/reports/balance-sheet.md
       - Customize: client/reports/customize.md
-  - AIS / TDS:
-      - Reconciliation: client/ais-tds.md
   - Configuration:
       - Overview: configuration/index.md
       - Updates: configuration/updates.md
       - CA Profiles: configuration/caprofiles.md
       - Service: configuration/service.md
       - Coding: configuration/coding.md
-      - Cache Cleanup: configuration/cache.md
+      - Cleanup: configuration/cache.md
+      - Upload Diagnostics: configuration/upload-diagnostics.md
       - Tally: configuration/tally.md
   - FAQ:
       - Common Issues: faq/common-issues.md

@@ -51,6 +51,7 @@ IN_SCOPE_ACTIONS = {
     ("settings", "service"),
     ("settings", "coding"),
     ("settings", "cache"),
+    ("settings", "upload_diagnostics"),
     ("settings", "tally"),
 }
 

@@ -11,28 +11,27 @@ symptoms:
   - branch conflict on import
 ---
 
-# Resolve import conflicts
+# Resolve branch conflict
 
-Resolve branch naming conflicts when Tally import detects duplicate or ambiguous branch mappings.
+Resolve a branch naming conflict when Tally import finds an income tax number already linked to existing branches.
 
 ## Prerequisites
 
-- A Tally import that reported branch conflicts
-- Access to **Import → Resolve Conflicts** (shown when conflicts exist)
+- A Tally import that opened **Resolve Branch Conflict**
 
 ## Steps
 
 ### Step 1: Open conflict resolution
 
-1. After import, follow the link or menu to **Resolve Conflicts**.
-2. Review the list of conflicting branches.
+1. After import, FinAuto opens **Resolve Branch Conflict** when the income tax number is already linked to existing branches.
+2. Review the branch choices on that page.
 
 ![Resolve conflicts screen listing branch mapping options](../../assets/images/import/resolve-conflict-01.png)
 
 ### Step 2: Map branches
 
-1. For each conflict, choose the correct FinAuto branch or create a mapping.
-2. Save resolutions and re-run import if prompted.
+1. Choose an existing **Branch Name**, or choose **Create New Branch**.
+2. Submit the form. FinAuto returns to **Import from Tally**.
 
 ## Related links
 

@@ -26,15 +26,16 @@ View the financial-year depreciation schedule with WDV, rates, amounts, and net 
 
 ### Step 1: Open depreciation chart
 
-1. Go to **Fixed Assets → Depreciation Chart** (or **FY Depreciation** per menu).
-2. Select company and FY in the top bar if not already set.
+1. Go to **Fixed Assets → Depreciation**.
+2. Confirm the page title is **Fixed Assets Depreciation**.
+3. Select company and FY in the top bar if not already set.
 
 ![Depreciation chart grid with WDV and depreciation columns](../../assets/images/depreciation/chart-01.png)
 
 ### Step 2: Review calculations
 
-1. Scan asset-wise columns: purchase value, WDV, useful life, depreciation rate, depreciation amount, net block.
-2. Export visible columns to Excel when needed for audit working papers.
+1. Scan asset-wise columns such as **Purchase Value**, **Opening WDV**, **Useful Life**, **Dep Rate**, **Dep Amount**, and **Net Block**.
+2. Click **Download** to save the fixed asset schedule workbook, or use the grid **Excel** export of visible columns.
 
 ### Step 3: Recalculate after changes
 

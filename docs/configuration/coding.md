@@ -13,7 +13,7 @@ symptoms:
 
 # Coding rules
 
-Refresh classification and coding rules from the FinAuto server for auto-code and report mapping.
+Refresh coding rules from the FinAuto server for auto-code and report mapping.
 
 ## Prerequisites
 
@@ -30,8 +30,8 @@ Refresh classification and coding rules from the FinAuto server for auto-code an
 
 ### Step 2: Sync rules
 
-1. Submit the form to pull the latest coding rules from the server.
-2. Confirm success message.
+1. Click **Update Rules**.
+2. Confirm the success message.
 
 !!! note "When to sync"
     Sync after server-side rule updates or when auto-code produces unexpected mappings.

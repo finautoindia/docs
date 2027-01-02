@@ -25,7 +25,7 @@ View financial years linked to a company, lock completed periods to prevent edit
 
 ### Step 1: Open FY management
 
-1. Go to **Company → Manage Companies**.
+1. Go to **Company**.
 2. Click **Manage FY data** (<i class="bi bi-calendar-check"></i>) on the company row.
 
 ![Financial years grid with lock and export actions](../../assets/images/company/fyear-01.png)

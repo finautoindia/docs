@@ -10,11 +10,12 @@ keywords:
 symptoms:
   - custom note missing
   - report format wrong
+  - excel does not match
 ---
 
 # Customize reports
 
-Configure company-specific report labels, accounting policy text, and disclosure notes used when generating financial statements.
+Upload a company-specific **Accounting Policies** workbook that FinAuto merges into the generated balance sheet package.
 
 ## Prerequisites
 
@@ -25,25 +26,35 @@ Configure company-specific report labels, accounting policy text, and disclosure
 
 ### Step 1: Open customization grid
 
-1. Go to **Reports → Customize** (or **Accounting Policies** per legacy menu).
+1. Go to **Reports → Customize**.
 2. Review existing customization rows for the company.
 
 ![Customize reports grid with accounting policy entries](../../assets/images/reports/customize-01.png)
 
-### Step 2: Add or edit entries
+### Step 2: Download starter and prepare the file
 
-1. Click **Add** or edit an existing note.
-2. Enter section key, display text, and ordering as required by your balance sheet format.
-3. Save changes before generating [Balance sheet](../reports/balance-sheet.md).
+1. Scroll to the bottom and download the **Accounting Policies starter (.xlsx)**.
+2. Edit the sheet contents with your disclosure text.
+3. Save as **`.xlsx`** (if you started from a balance sheet `.xlsm`, use Save As → Excel Workbook).
 
-### Step 3: Verify in output
+Accepted sheet names (any one is enough):
 
-1. Generate balance sheet for the FY.
-2. Confirm custom notes appear in the exported report package.
+| Balance sheet format | Sheet name |
+|----------------------|------------|
+| Company / 2022 formats | `Accounting Policies` |
+| Ind AS Annual / Quarterly | `Corp Info & Acctg Policies` |
+| Legacy LLP | `Acctg Policies` |
+
+### Step 3: Add the customization
+
+1. Click **Add**.
+2. Set **Report Type** (`BalanceSheet`) and **Report Section** to **Accounting Policies**.
+3. Upload the `.xlsx` file in **Report** and set **Position** (leave `0` for the system default).
+4. Click **Submit**, then generate [Balance sheet](balance-sheet.md) and confirm the policies sheet was replaced (not duplicated).
 
 ## Related links
 
-- [Balance sheet](../reports/balance-sheet.md)
+- [Balance sheet](balance-sheet.md)
 - [Manage company](../company/index.md)
 - [Fixed asset register](../depreciation/register.md)
 
@@ -51,8 +62,10 @@ Configure company-specific report labels, accounting policy text, and disclosure
 
 | Symptom | Likely cause | Resolution |
 |---------|--------------|------------|
+| Excel file should contain a sheet named… | Wrong sheet title | Rename the sheet to one of the accepted names above |
+| Upload a valid excel file | Wrong extension | Save as `.xlsx` before upload |
 | Note not in BS | Wrong company or format | Verify company bar and report format |
-| Duplicate sections | Overlapping keys | Remove or merge duplicate customization rows |
+| Already configured | A policies file already exists for this company | Edit or delete the existing row before adding another |
 
 See also [Common issues](../../faq/common-issues.md).
 

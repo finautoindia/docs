@@ -19,14 +19,14 @@ View outstanding customer balances by aging bucket and recalculate receivables f
 ## Prerequisites
 
 - [Aging vouchers](vouchers.md) imported for the financial year
-- Company, FY, and period set in the company bar
+- Company and FY set in the company bar (the period dropdown appears when quarterly or half-yearly reports are enabled)
 
 ## Steps
 
 ### Step 1: Open receivables grid
 
 1. Go to **Aging → Trade Receivables**.
-2. Review ledger-wise outstanding and day buckets (0–30, 31–60, etc.).
+2. Review ledger-wise outstanding and day buckets (0–30, 31–60, etc.). Only ledgers whose codes start with `tr` are included.
 
 ### Step 2: Calculate aging
 

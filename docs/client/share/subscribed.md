@@ -17,32 +17,37 @@ Record shares subscribed by shareholders and import bulk share capital data from
 
 ## Prerequisites
 
-- [Authorized capital](authorized.md) defined
-- [Shareholders](holders.md) list (can be created via import)
+- [Authorised capital](authorized.md) defined, or let first-time subscribed import derive authorised and issued totals
+- [Holders](holders.md) list (can be created via import)
 
 ## Steps
 
 ### Step 1: Open subscribed capital
 
-1. Go to **Share → Subscribed**.
-2. Review subscribed amounts per shareholder and class.
+1. Go to **Share → Subscribed Capital**.
+2. Confirm the page title is **Shares Subscribed**, then review subscribed amounts per shareholder and class. **No Shares** is calculated.
 
 ![Subscribed capital grid with Excel template link](../../assets/images/share/subscribed-01.png)
 
 ### Step 2: Import from Excel
 
-1. Scroll to the bottom and click **Download Excel Template**.
-2. Fill share details (holder, class, shares, amounts).
-3. Go to **Import → Import from Excel** under Share and upload the file.
+1. Go to **Import → From Excel**.
+2. On the **Share capital** card, download either:
+   - **subscribed only (recommended)** — sheet `Shares Subscribed`
+   - **full (all share sheets)** — authorised, issued, buyback, holders, subscribed, payments, and transfer logs
+3. Fill the sheets you need. Keep sheet names and header labels unchanged.
+4. Upload the workbook on the **Share capital** card and click **Import**.
+
+This page has no **Download Excel Template** control. Share capital import is company-level, not FY data import. The company package zip also includes a share-capital workbook.
 
 ### Step 3: Verify holdings
 
-1. Update [Shareholder](holders.md) categories after import.
+1. Update [Holders](holders.md) categories after import.
 2. Open [Holding report](holding-report.md) to confirm percentages.
 
 ## Related links
 
-- [Shareholders](holders.md)
+- [Holders](holders.md)
 - [Payments](payments.md)
 - [Import from Excel](../import/excel.md)
 
@@ -50,8 +55,8 @@ Record shares subscribed by shareholders and import bulk share capital data from
 
 | Symptom | Likely cause | Resolution |
 |---------|--------------|------------|
-| Import rejected | Invalid holder ID | Create shareholders first or use template IDs |
-| Totals do not tie | Rounding in template | Use template formulas; re-export |
+| Import rejected | Changed sheet names or headers | Use the downloaded template from **Import → From Excel** |
+| Totals do not tie | Rounding or missing sheets | Re-check face value, share type, and subscribed amounts |
 
 See also [Common issues](../../faq/common-issues.md).
 

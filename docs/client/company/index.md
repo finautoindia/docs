@@ -31,17 +31,19 @@ Create companies, set PAN and depreciation method, and manage branches, financia
 
 ### Step 1: Open the company grid
 
-1. Click **Company** in the main menu (or open **Company → Manage Companies**).
+1. Click **Company** in the main menu.
 2. Review the **Manage Company** page header and company selector in the top bar.
 
 ### Step 2: Add a company
 
 1. Click **Add** (or the add icon) in the grid toolbar.
 2. Enter company details:
-   - **Display name** and legal **company name**
-   - **Income tax number (PAN)** — required for Tally import
-   - **Depreciation method** (SLM or WDV)
-   - **CA profile** (optional; create under [CA Profiles](../../configuration/caprofiles.md))
+   - **Company Name** — used on the balance sheet
+   - **Branch Name** — must match the name in Tally or the source books
+   - **Income Tax Number** (PAN) — required for Tally import; keep it the same for all branches
+   - **Status**, **Format**, and **Location Type** (Head Office or Branch)
+   - **Depreciation Method** (SLM or WDV) when shown for the selected status
+   - **CA** (optional; create under [CA Profiles](../../configuration/caprofiles.md))
 3. Save the record.
 
 !!! warning "Deleting a company"

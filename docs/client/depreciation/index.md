@@ -6,14 +6,14 @@ function: index
 
 # Fixed assets
 
-Maintain the fixed asset register, record shifts between categories, and run depreciation schedules.
+Maintain the fixed asset register, record double and triple shift days, and run depreciation schedules.
 
 <div class="fa-docs-link-grid" markdown="1">
 
 - [Register](register.md) — add and edit assets
-- [Asset Shifts](asset-shifts.md) — move assets between blocks
+- [Asset Shifts](asset-shifts.md) — double and triple shift days
 - [Depreciation Chart](chart.md) — period-wise depreciation
-- [By Asset](by-asset.md) — asset-level schedule
+- [By Asset](by-asset.md) — open from the Register **Depreciation Table** icon
 
 </div>
 

@@ -26,7 +26,7 @@ Download and install the latest FinAuto Client when a new version is available.
 ### Step 1: Open updates
 
 1. Go to **Configuration → Updates**.
-2. If a new version is available, the page shows a notification.
+2. Confirm the page title is **Software Update**. If a new version is available, the page shows a download notice; otherwise it shows **No updates available.**
 
 ![Software updates screen with download action](../assets/images/configuration/updates-01.png)
 

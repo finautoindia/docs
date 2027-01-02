@@ -21,19 +21,19 @@ Generate Schedule III–ready balance sheets for the selected company and period
 
 - Trial balance imported and [ledgers coded](../trial-balance/ledgers.md)
 - Service configuration valid ([Service settings](../../configuration/service.md))
-- Company CA profile assigned if required for salutation
+- Company **CA** assigned if required for salutation
 
 ## Steps
 
 ### Step 1: Open balance sheet
 
-1. From **Company** grid links or **Reports → Balance Sheet**, open the balance sheet screen.
-2. Select period (annual, quarterly, or half-yearly if enabled).
+1. From the **Company** grid, click **Generate Balance Sheet** for the selected company.
+2. Confirm the page title is **Balance Sheet**, then select the financial year. The period dropdown appears when quarterly or half-yearly reports are enabled.
 
 ### Step 2: Generate
 
-1. Choose **local** or **cloud** generation if prompted (cloud recommended for large files — see service metadata).
-2. Click generate and wait for completion.
+1. Review **Company Name**, **Status**, and **Income Tax Number** on the form.
+2. Click **Generate** and wait for completion. Cloud generation is controlled by **Generate Reports in Cloud** on [Service](../../configuration/service.md).
 3. Download or open the Excel output.
 
 !!! warning "Unclassified ledgers"
@@ -54,7 +54,7 @@ Generate Schedule III–ready balance sheets for the selected company and period
 | Symptom | Likely cause | Resolution |
 |---------|--------------|------------|
 | Unclassified ledger error | Missing codes | Auto-code or assign codes |
-| Cloud generation slow | Large dataset | Expected; use cloud mode for support visibility |
+| Cloud generation slow | Large dataset | Expected when **Generate Reports in Cloud** is enabled |
 | Rounding / denomination | Excel MASTER SHEET | Use **Convert To** dropdown in exported MASTER SHEET (see FAQ) |
 
 See also [Common issues](../../faq/common-issues.md).

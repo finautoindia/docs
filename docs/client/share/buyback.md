@@ -17,15 +17,16 @@ Record share buyback transactions and reduce capital proportionately across shar
 
 ## Prerequisites
 
-- [Issued capital](issued.md) and [Shareholders](holders.md) up to date
+- [Issued capital](issued.md) and [Holders](holders.md) up to date
 - Buyback board resolution date and price
 
 ## Steps
 
 ### Step 1: Add buyback entry
 
-1. Go to **Share → Buyback**.
-2. Click **Add** and enter buyback date, shares cancelled, and amount.
+1. Go to **Share → Buy Back Capital**.
+2. Confirm the page title is **Share Capital BuyBack**.
+3. Click **Add** and enter **Ref No**, **Buy Back Capital**, **Buy Back Date**, **Share Type**, **Percentage**, and **Face Value**.
 
 ![Share buyback entry grid](../../assets/images/share/buyback-01.png)
 
@@ -35,7 +36,7 @@ Record share buyback transactions and reduce capital proportionately across shar
 ### Step 2: Post transfer logs
 
 1. Open [Transfer logs](transfer-logs.md).
-2. Record seller-side reductions matching the buyback allocation.
+2. Record **buyback** or **withdraw** rows for the affected holders matching the buyback allocation.
 
 ## Related links
 

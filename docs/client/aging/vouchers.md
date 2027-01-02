@@ -6,7 +6,6 @@ function: vouchers
 keywords:
   - vouchers
   - aging import
-  - excel template
 symptoms:
   - vouchers not imported
   - aging empty
@@ -18,29 +17,31 @@ Import or review voucher lines used to compute trade receivables and payables ag
 
 ## Prerequisites
 
-- Company and financial year selected
+- Company selected
 - For Tally users: [Import from Tally](../import/tally.md) with **Import Data for Aging** checked
-- For non-Tally users: Excel template from this screen
 
 ## Steps
 
 ### Step 1: Open vouchers grid
 
 1. Go to **Aging → Vouchers**.
-2. Review existing voucher rows for the selected company and FY.
+2. Review existing voucher rows for the selected company.
 
 ![Aging Vouchers grid with company bar and voucher import options](../../assets/images/aging/vouchers-01.png)
 
 ### Step 2: Import voucher data
 
-**Tally users:** Vouchers import automatically with Tally data when aging import is enabled.
+**Tally users:** Vouchers import with Tally data when **Import Data for Aging** is enabled.
 
 **Excel users:**
 
-1. Scroll to the template section at the bottom of the page.
-2. Download the voucher Excel template.
-3. Fill required voucher details (ledger, amounts, dates).
-4. Upload via **Import from Excel** and follow on-screen validation.
+1. Go to **Import → From Excel**.
+2. Download **AgingVouchersTemplate.xlsx** from the **Aging vouchers** card.
+3. Keep the sheet name **Aging Vouchers**. External Id must match the related ledger; Ref No must be unique per voucher.
+4. Upload the file on that card and click **Import**.
+5. Confirm rows appear on **Aging → Vouchers**.
+
+This page has no template download. Aging report Excel files from **Aging → Report** are aging output, not voucher import files. Aging voucher import is company-level and stays available when the FY is locked.
 
 ### Step 3: Refresh aging
 
@@ -52,14 +53,14 @@ Import or review voucher lines used to compute trade receivables and payables ag
 
 - [Aging report](report.md)
 - [Import from Tally](../import/tally.md)
-- [Import data templates](../import/import-data.md)
+- [Import from Excel](../import/excel.md)
 
 ## Troubleshooting
 
 | Symptom | Likely cause | Resolution |
 |---------|--------------|------------|
 | No vouchers after Tally import | Aging option not ticked | Re-import with **Import Data for Aging** enabled |
-| Excel import rejected | Template version mismatch | Re-download template from this page |
+| Excel import rejected | Wrong sheet name or headers | Use `AgingVouchersTemplate.xlsx` and keep the `Aging Vouchers` sheet |
 | Aging buckets wrong | Prior FY outstanding | Import prior-year vouchers |
 
 See also [Common issues](../../faq/common-issues.md).

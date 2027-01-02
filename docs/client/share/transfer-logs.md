@@ -13,26 +13,27 @@ symptoms:
 
 # Transfer logs
 
-Record share transfers, transmissions, and buyback-related holder adjustments across financial years.
+Record holder allotments, withdrawals, and buyback adjustments that drive the holding report.
 
 ## Prerequisites
 
-- [Shareholders](holders.md) and [Issued capital](issued.md) configured
-- Transfer deed dates and parties
+- [Holders](holders.md) and [Issued capital](issued.md) configured
+- Action dates and holder names as registered in **Share Holders**
 
 ## Steps
 
 ### Step 1: Open transfer logs
 
 1. Go to **Share → Transfer Logs**.
-2. Review historical transfers for the company.
+2. Confirm the page title is **Share Transfer Logs**, then review historical rows for the company.
 
 ![Share transfer logs grid](../../assets/images/share/transfer-logs-01.png)
 
 ### Step 2: Add transfer
 
-1. Click **Add** and enter transfer date, seller, buyer, share class, and quantity.
-2. For [Buyback](buyback.md), post seller reductions on the **same date** as the buyback entry.
+1. Click **Add** and enter **Ref No**, **Share Holder**, **Capital**, **Action Type** (`allot`, `withdraw`, or `buyback`), **Action Date**, **Share Type**, **Percentage**, and **Face Value**. **No Shares** is calculated.
+2. For a transfer between holders, add a **withdraw** row for the seller and an **allot** row for the buyer on the same date.
+3. For [Buyback](buyback.md), post **buyback** or **withdraw** rows for the affected holders on the **same date** as the buyback entry.
 
 ### Step 3: Validate holdings
 
@@ -48,8 +49,8 @@ Record share transfers, transmissions, and buyback-related holder adjustments ac
 
 | Symptom | Likely cause | Resolution |
 |---------|--------------|------------|
-| Negative holding | Transfer quantity too high | Correct transfer shares |
-| Buyback imbalance | Missing transfer log | Add proportional withdrawal on buyback date |
+| Negative holding | Withdraw or buyback capital too high | Correct the capital on the transfer row |
+| Buyback imbalance | Missing transfer log | Add matching holder rows on the buyback date |
 
 See also [Common issues](../../faq/common-issues.md).
 

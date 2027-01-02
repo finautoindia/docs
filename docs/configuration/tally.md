@@ -14,7 +14,7 @@ symptoms:
 
 # Tally configuration
 
-Set Tally install location, ODBC port, and optional ledger group codes for balance sheet generation.
+Set **Tally Install Location**, **Tally ODBC Port**, and optional ledger group codes for balance sheet generation.
 
 ## Prerequisites
 
@@ -30,13 +30,13 @@ Set Tally install location, ODBC port, and optional ledger group codes for balan
 
 ### Step 2: Set path and port
 
-1. Enter **Tally install location** (for example `C:\Program Files\TallyPrime`).
-2. Set **ODBC port** to **9000** (Tally default).
+1. Enter **Tally Install Location** (for example `C:\Program Files\TallyPrime`).
+2. Set **Tally ODBC Port** to **9000** (Tally default).
 3. Click **Save**.
 
 ### Step 3: Code list (optional)
 
-Download the **code list** template from this page to assign optional group codes in Tally.
+Click **Download code list** on this page to assign optional group codes in Tally.
 
 ![Tally ODBC configuration in Tally Help settings](../assets/images/configuration/install-tally-odbc-01.png)
 

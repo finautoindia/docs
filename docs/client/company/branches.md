@@ -5,7 +5,7 @@ controller: company
 function: branches
 keywords:
   - branches
-  - headquarters
+  - head office
   - pan
   - multi-entity
 symptoms:
@@ -15,28 +15,28 @@ symptoms:
 
 # Branches
 
-Link branch companies to a headquarters entity so consolidated reporting and balance sheet generation treat them as one income-tax group.
+Link branch companies to a **Head Office** entity so consolidated reporting and balance sheet generation treat them as one income-tax group.
 
 ## Prerequisites
 
-- Headquarters company created on [Manage company](index.md) with **location type** set to headquarters
-- Branch companies share the same **income tax number (PAN)** as the headquarters
+- Head Office company created on [Manage company](index.md) with **Location Type** set to **Head Office**
+- Branch companies share the same **income tax number (PAN)** as the Head Office
 - Branch records exist as separate companies in the grid
 
 ## Steps
 
 ### Step 1: Open branch management
 
-1. Go to **Company → Manage Companies**.
-2. On the headquarters row, click the **Manage Branches** icon (<i class="bi bi-diagram-3"></i>).
-3. Confirm the page header shows **Branches** for the selected headquarters.
+1. Go to **Company**.
+2. On the Head Office row, click the **Manage Branches** icon (<i class="bi bi-diagram-3"></i>).
+3. Confirm the page header shows **Branches** for the selected Head Office.
 
 ![Manage Company grid with Manage Branches action on headquarters row](../../assets/images/company/company-branches-01.png)
 
 ### Step 2: Add branches
 
 1. Click **Add** in the branches grid.
-2. Select a branch company from the autocomplete list (only companies with matching PAN and non-headquarters location type appear).
+2. Select a branch company from the autocomplete list (only companies with matching PAN and **Location Type** **Branch** appear).
 3. Save the link.
 
 ### Step 3: Export branch data
@@ -55,8 +55,8 @@ Link branch companies to a headquarters entity so consolidated reporting and bal
 
 | Symptom | Likely cause | Resolution |
 |---------|--------------|------------|
-| "Could not find any applicable branch" | PAN mismatch or no branch companies | Ensure branch companies use the same PAN as HQ and are not marked headquarters |
-| Manage Branches icon missing | Row is not headquarters | Only headquarters location type shows the branches action |
+| "Could not find any applicable branch" | PAN mismatch or no branch companies | Ensure branch companies use the same PAN as the Head Office and have Location Type Branch |
+| Manage Branches icon missing | Row is not Head Office | Only Head Office location type shows the branches action |
 | Consolidated BS incomplete | Branch FY data not imported | Import each branch for the same FY before generating |
 
 See also [Common issues](../../faq/common-issues.md).

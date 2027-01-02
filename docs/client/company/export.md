@@ -25,7 +25,7 @@ Download a full company data package (all financial years) for backup, migration
 
 ### Step 1: Start export
 
-1. Go to **Company → Manage Companies**.
+1. Go to **Company**.
 2. Click **Export Company Data** (<i class="bi bi-download"></i>) on the company row.
 3. Wait on the page until the browser download starts.
 
@@ -37,7 +37,7 @@ Download a full company data package (all financial years) for backup, migration
 ### Step 2: Store the package
 
 1. Save the downloaded archive in a secure location.
-2. Use FY-specific export from [Financial years](fyear.md) when you only need selected years.
+2. Use FY-specific export from [Financial years](fyear.md) when you only need selected years. The company grid **ExcelZip** action (**Export all companies data**) downloads every company in one package.
 
 ## Related links
 

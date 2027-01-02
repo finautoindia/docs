@@ -27,8 +27,8 @@ Generate and download an Excel workbook with trade receivables and payables agin
 
 ### Step 1: Review report scope
 
-1. Go to **Aging → Aging Report**.
-2. Confirm **Company**, **Financial year**, **Period**, and **Entity type** on the left card match your intent.
+1. Go to **Aging → Report**.
+2. Confirm **Company**, **Financial year**, **Period**, and **Entity type** on the left card match your intent. The **Period** dropdown appears in the top bar only when **Enable Quarterly or Half Yearly Balance Sheets** is on in [Service](../../configuration/service.md).
 
 ### Step 2: Update aging data (if needed)
 

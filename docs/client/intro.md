@@ -23,14 +23,15 @@ The top menu in FinAuto Client matches the tabs in this documentation:
 | Menu | What you do there |
 |------|-------------------|
 | **Company** | Create companies, branches, financial years, export data |
-| **Import** | Load trial balance, stock, assets, and vouchers from Excel or Tally |
+| **Import** | Load trial balance, stock, assets, vouchers, and share capital from Excel or Tally |
 | **Trial Balance** | Edit ledgers and stock after import |
 | **Aging** | Trade receivables / payables and Excel aging reports |
 | **Fixed Assets** | Register, shifts, depreciation schedules |
 | **Share** | Authorised / issued capital, holders, transfers |
-| **Reports** | Balance sheet and custom report layouts |
-| **AIS / TDS** | Reconcile books with AIS or Form 26AS when the licence includes it |
-| **Configuration** | Service API key, Tally ODBC, coding rules, updates |
+| **Reports** | Customize accounting policies |
+| **Configuration** | Service API key, Tally ODBC, coding rules, cleanup, diagnostics, updates |
+
+Balance sheet generation is opened from the company grid.
 
 ## Recommended first-day path
 

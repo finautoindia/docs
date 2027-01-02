@@ -39,7 +39,7 @@ Pull ledgers, stock items, fixed assets, aging vouchers, and related data from T
 
 ### Step 3: Select data and import
 
-1. In the **Import** card, tick the data types to import (ledgers, stock, fixed assets, aging, etc.).
+1. In the **Import** card, tick **Import Ledgers**, **Import Stocks**, **Import Fixed Asset Additions**, and **Import Data for Aging** as needed.
 2. Click **Import from Tally**.
 3. Wait until the progress message completes — do not close the page during import.
 
